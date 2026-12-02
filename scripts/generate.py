@@ -1228,7 +1228,7 @@ def build_readme(cfg):
         "",
         f"## {S['h_tools']}",
         "",
-        f'<img src="assets/languages.svg" width="100%" alt="{esc(S["lang_title"])}">',
+        f'<img src="assets/languages.svg" width="100%" alt="{esc(S["lang_title"] + ". " + S["lang_sub"])}">',
         "",
         f'<img src="assets/toolkit.svg" width="100%" alt="{esc("; ".join(g["label"] + ": " + ", ".join(g["items"]) for g in cfg["toolkit"]))}">',
         "",

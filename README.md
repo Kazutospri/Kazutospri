@@ -11,7 +11,7 @@
 
 ## Herramientas
 
-<img src="assets/languages.svg?v=7897d14b" width="100%" alt="Stack de lenguajes">
+<img src="assets/languages.svg?v=7897d14b" width="100%" alt="Stack de lenguajes. Ponderado por código en repos públicos">
 
 <img src="assets/toolkit.svg?v=bd47eb61" width="100%" alt="Backend: PHP 8.3, Laravel 13, Python, Django; Frontend: Blade, Tailwind CSS, Vite; Datos: MySQL; Calidad: PHPUnit, Larastan, Pint; Entrega: Docker, Sail, Git, GitLab CI, GitHub">
 
